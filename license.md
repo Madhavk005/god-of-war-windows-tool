@@ -208,4 +208,4 @@ tool completely — there is no uninstaller and no registry entry.
 
 ---
 
-*god-of-war-windows-tool · Updated 2026-12-30 · Shared under the MIT License*
+*god-of-war-windows-tool · Updated 2026-12-31 · Shared under the MIT License*
